@@ -1,0 +1,43 @@
+[
+    {
+        "title": "LinkTree Website",
+        "tech": "HTML & CSS",
+        "image": "./assets/img/project/linktree.png",
+        "desc": "Halaman link sederhana dan mirip Linktree, dibangun menggunakan HTML dan CSS murni.",
+        "links": {
+            "demo": "404.html",
+            "code": "404.html"
+        }
+    },
+    {
+        "title": "Portfolio Website",
+        "tech": "HTML, CSS & Bootstrap",
+        "image": "./assets/img/project/portfolio.png",
+        "desc": "This is my project for personal portfolio.",
+        "links": {
+            "demo": "404.html",
+            "code": "404.html"
+        }
+    },
+    {
+        "title": "Aplikasi Laundry",
+        "tech": "PHP, MySQL, CSS, Bootstrap",
+        "image": "./assets/img/project/Loundry.png",
+        "desc": "Web-based laundry management system using PHP (Native)."
+,
+        "links": {
+            "demo": "404.html",
+            "code": "404.html"
+        }
+    },
+        {
+        "title": "Aplikasi Peminjaman Alat",
+        "tech": "PHP, MySQL, CSS, Bootstrap",
+        "image": "./assets/img/project/peminjamanalat.PNG",
+        "desc": "Web-based tool lending system using PHP (Native).",
+        "links": {
+            "demo": "404.html",
+            "code": "404.html"
+        }
+    }
+]
